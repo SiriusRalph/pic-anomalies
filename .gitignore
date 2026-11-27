@@ -1,0 +1,11 @@
+# Données (trop lourdes pour GitHub)
+*.RData
+*.csv
+*.joblib
+# Secrets : ne JAMAIS publier une clé API
+.env
+# Fichiers automatiques
+.ipynb_checkpoints/
+__pycache__/
+mlruns/
+mlflow.db

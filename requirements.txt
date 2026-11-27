@@ -1,0 +1,10 @@
+pandas
+numpy
+pyreadr
+scikit-learn
+shap
+matplotlib
+mlflow
+joblib
+streamlit
+altair
