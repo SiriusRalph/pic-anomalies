@@ -43,8 +43,8 @@ Les fichiers de données sont trop lourds pour GitHub : ils ne sont pas dans le 
 
 | Modèle | Précision | Rappel | F1 | Fausses alertes |
 |---|---|---|---|---|
-| Isolation Forest | 0,68 | 0,02 | 0,039 | ≈ 1 % |
-| PCA | 0,99 | 0,618 | 0,761 | ≈ 1 % |
+| Isolation Forest | 0,68 | 0,02 | 0,039 | 1,66 % |
+| PCA | 0,99 | 0,618 | 0,761 | 1,12 % |
 | **Système final** | **0,993** | **0,938** | **0,965** | **1,12 %** |
 
 **Ce que nous avons appris** : l'Isolation Forest repère très bien les pannes qui touchent beaucoup de capteurs, mais rate celles qui ne touchent qu'un seul capteur.
