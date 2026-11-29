@@ -1,8 +1,14 @@
 __pycache__/
 *.pyc
 .pytest_cache/
-data/*.db
-# le modèle est versionné dans MLflow, pas dans Git
-data/*.joblib
+.ipynb_checkpoints/
 .venv/
 .env
+
+# Données volumineuses et artefacts locaux
+data/*.db
+data/*.joblib
+*.RData
+*.csv
+mlruns/
+mlflow.db
