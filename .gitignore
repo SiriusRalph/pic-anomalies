@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.db
+# le modèle est versionné dans MLflow, pas dans Git
+data/*.joblib
+.venv/
+.env
