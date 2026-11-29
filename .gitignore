@@ -1,11 +1,14 @@
-# Données (trop lourdes pour GitHub)
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Données volumineuses et artefacts locaux
+data/*.db
+data/*.joblib
 *.RData
 *.csv
-*.joblib
-# Secrets : ne JAMAIS publier une clé API
-.env
-# Fichiers automatiques
-.ipynb_checkpoints/
-__pycache__/
 mlruns/
 mlflow.db
